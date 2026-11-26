@@ -1,0 +1,19 @@
+[package]
+name = "openworld-host"
+version = "0.1.0"
+edition = "2021"
+description = "Serves an OpenWorld stream export and accepts Package for Host zips."
+license = "MIT"
+
+[dependencies]
+tiny_http = "0.12"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+serde_json = "1"
+hmac = "0.12"
+sha2 = "0.10"
+base64 = "0.22"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

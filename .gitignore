@@ -1,0 +1,19 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.log
+
+# Rust build output
+target/
+
+# Created in the user project when DigHoleIt is installed; shipping it breaks U# without DigHoleIt
+Runtime/Terrain/ChunkTerrain.asset
+Runtime/Terrain/ChunkTerrain.asset.meta
+
+# Internal development log
+Documentation~/PROGRESS.md

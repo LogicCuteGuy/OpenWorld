@@ -1,0 +1,31 @@
+{
+  "name": "com.logiccuteguy.openworld",
+  "displayName": "OpenWorld - Streamed Chunk World Engine",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "Chunk-grid world engine for VRChat. Loads and unloads chunks around the player, shows far chunks as octahedral impostors, renders placed objects with GPU instancing driven by data textures, and streams placement data from the web (textures and lightmaps via StreamData). Built to keep world size small and FPS high without baked occlusion culling or per-object LOD.",
+  "keywords": [
+    "chunk",
+    "streaming",
+    "impostor",
+    "gpu instancing",
+    "vrchat",
+    "udonsharp"
+  ],
+  "author": {
+    "name": "LogicCuteGuy",
+    "url": "https://github.com/LogicCuteGuy"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "vpmDependencies": {
+    "com.vrchat.worlds": "3.x.x >=3.10.5",
+    "com.logiccuteguy.streamdata": ">=0.0.1"
+  },
+  "documentationUrl": "https://docs.logiccuteguy.com/unity-vrc/openworld/intro",
+  "licensesUrl": "https://github.com/LogicCuteGuy/OpenWorld/blob/main/LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LogicCuteGuy/OpenWorld.git"
+  }
+}

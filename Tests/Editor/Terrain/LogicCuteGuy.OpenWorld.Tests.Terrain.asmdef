@@ -1,0 +1,40 @@
+{
+    "name": "LogicCuteGuy.OpenWorld.Tests.Terrain",
+    "rootNamespace": "LogicCuteGuy.OpenWorld.Tests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "LogicCuteGuy.OpenWorld.Udon",
+        "LogicCuteGuy.OpenWorld.Editor",
+        "UdonSharp.Runtime",
+        "VRC.Udon",
+        "LogicCuteGuy.OpenWorld.Terrain",
+        "LogicCuteGuy.DigHoleIt.Udon",
+        "LogicCuteGuy.StreamData.Udon"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "VRCSDK3.dll",
+        "VRCSDKBase.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS",
+        "VRC_SDK_VRCSDK3",
+        "OPENWORLD_DIGHOLEIT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.logiccuteguy.digholeit",
+            "expression": "",
+            "define": "OPENWORLD_DIGHOLEIT"
+        }
+    ],
+    "noEngineReferences": false
+}

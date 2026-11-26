@@ -1,0 +1,40 @@
+{
+    "name": "LogicCuteGuy.OpenWorld.Editor",
+    "rootNamespace": "LogicCuteGuy.OpenWorld.Editor",
+    "references": [
+        "LogicCuteGuy.OpenWorld.Udon",
+        "LogicCuteGuy.OpenWorld.Settings",
+        "LogicCuteGuy.OpenWorld.Terrain",
+        "LogicCuteGuy.DigHoleIt.Core",
+        "LogicCuteGuy.DigHoleIt.Udon",
+        "UdonSharp.Editor",
+        "UdonSharp.Runtime",
+        "VRC.Udon",
+        "VRC.Udon.Editor",
+        "VRC.SDKBase",
+        "VRC.SDK3",
+        "VRC.SDKBase.Editor",
+        "VRC.SDK3.Editor",
+        "LogicCuteGuy.StreamData.Udon",
+        "LogicCuteGuy.StreamData.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "VRC_SDK_VRCSDK3"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.logiccuteguy.digholeit",
+            "expression": "",
+            "define": "OPENWORLD_DIGHOLEIT"
+        }
+    ],
+    "noEngineReferences": false
+}
